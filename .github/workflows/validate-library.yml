@@ -1,0 +1,27 @@
+name: Validate library upload
+on: [pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check paths and file types
+        run: |
+          git fetch origin main
+          node scripts/validate-library.mjs
+      - name: Check file sizes (max 50 MB)
+        run: |
+          fail=0
+          for f in $(git diff --name-only origin/main...HEAD); do
+            if [ -f "$f" ] && [ "$(stat -c%s "$f")" -gt 52428800 ]; then
+              echo "Too big (>50MB): $f"; fail=1
+            fi
+          done
+          exit $fail
