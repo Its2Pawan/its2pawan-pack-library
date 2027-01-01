@@ -1,4 +1,4 @@
-# 🎬 Its2Pawan Pack Library
+# 🎬 Assets Library
 
 **Editing Pack & Thumbnail Pack library** — free, community-contributed, sorted by game and category.
 Browse and download on the live site, upload your own pack with a pull request.

@@ -6,14 +6,14 @@ export default function Home(){
  return <><section className="hero">
   <h1>Editing Pack <span>&</span> Thumbnail Pack</h1>
   <p className="sub">GFX, GIF, overlays, transitions, backgrounds, icons, UI — sorted by game and category.
-  Browse free, download in one click, upload your own pack with a pull request.</p>
+  A free library for all creators — browse, direct download, and upload your own pack with a pull request.</p>
   <div className="stats">
    <div><b>{items.length}</b><small>assets</small></div>
    <div><b>{items.filter(i=>i.type==='editing').length}</b><small>editing</small></div>
    <div><b>{items.filter(i=>i.type==='thumbnail').length}</b><small>thumbnail</small></div>
    <div><b>9</b><small>games</small></div>
   </div>
-  <div className="cta"><Link className="btn primary" href="#library">Browse library</Link>
+  <div className="cta"><Link className="btn primary" href="#library">Visit Library</Link>
   <a className="btn" href="https://github.com/Its2Pawan/its2pawan-pack-library/upload/main/library" target="_blank" rel="noopener">Upload your pack</a></div>
  </section>
  <main id="library"><AssetGrid items={items}/>

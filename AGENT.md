@@ -1,4 +1,4 @@
-# AGENT.md — Its2Pawan Pack Library
+# AGENT.md — Assets Library
 
 For AI agents working in this repo.
 

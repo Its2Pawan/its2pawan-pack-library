@@ -12,13 +12,11 @@ export function Preview({item}){
  return <span className="file">.{item.ext}</span>;
 }
 export function Card({item}){
- const [copied,setCopied]=useState(false);
  return <article className="card"><div className="thumb"><Preview item={item}/></div><div className="body">
   <h3>{item.name}</h3>
   <div className="tags"><span className="tag">{pretty(item.type)}</span><span className="tag">{pretty(item.game)}</span>
   <span className="tag">{pretty(item.category)}</span><span className="tag">{size(item.size)}</span></div>
-  <div className="actions"><a className="btn primary small" href={raw(item.path)} download>Download</a>
-  <button className="btn small" onClick={()=>{navigator.clipboard.writeText(item.path);setCopied(true);}}>{copied?'Copied ✓':'Copy path'}</button></div>
+  <div className="actions"><a className="btn primary small" href={'/download/'+item.path}>Direct Download</a></div>
  </div></article>;
 }
 export default function AssetGrid({items}){
