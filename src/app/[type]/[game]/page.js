@@ -19,7 +19,7 @@ export default async function GamePage({params}){
  const items=getCatalog();
  return <main><p className="crumbs"><Link href="/">Home</Link> / <Link href={`/${type}/`}>{pretty(type)}</Link> / {pretty(game)}</p>
  <h1>{pretty(game)} {pretty(type)} Pack</h1><p className="sub">Choose a category.</p>
- <div className="grid">{tax[type].map(c=><article className="card" key={c}><div className="body">
-  <h3><Link href={`/${type}/${game}/${c}/`}>{pretty(game)} {pretty(c)}</Link></h3>
-  <p>{items.filter(i=>i.type===type&&i.game===game&&i.category===c).length} asset(s)</p></div></article>)}</div></main>;
+ <div className="grid">{tax[type].map(c=><Link className="card catcard" key={c} href={`/${type}/${game}/${c}/`}><div className="body">
+  <h3>{pretty(game)} {pretty(c)}</h3>
+  <p>{items.filter(i=>i.type===type&&i.game===game&&i.category===c).length} assets</p><span className="viewcat">Click to view</span></div></Link>)}</div></main>;
 }

@@ -16,7 +16,7 @@ export default async function TypePage({params}){
  const items=getCatalog();
  return <main><p className="crumbs"><Link href="/">Home</Link> / {pretty(type)}</p>
  <h1>{pretty(type)} Pack</h1><p className="sub">Choose a game.</p>
- <div className="grid">{tax.games.map(g=><article className="card" key={g}><div className="body">
-  <h3><Link href={`/${type}/${g}/`}>{pretty(g)} {pretty(type)} Pack</Link></h3>
-  <p>{items.filter(i=>i.type===type&&i.game===g).length} asset(s)</p></div></article>)}</div></main>;
+ <div className="grid">{tax.games.map(g=><Link className="card catcard" key={g} href={`/${type}/${g}/`}><div className="body">
+  <h3>{pretty(g)} {pretty(type)} Pack</h3>
+  <p>{items.filter(i=>i.type===type&&i.game===g).length} assets</p><span className="viewcat">Click to view</span></div></Link>)}</div></main>;
 }

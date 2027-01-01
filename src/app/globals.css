@@ -99,3 +99,26 @@ footer{background:var(--surface);color:#6e6e73;font-size:13px;padding:28px clamp
 #library{scroll-margin-top:96px}
 html{scroll-behavior:smooth}
 .more{text-align:center;margin:28px 0}
+
+/* UI fix pass — apple-design + ui-ux-pro-max: custom fonts, no blue link text,
+   whole category card clickable, 44px targets, focus rings, checkerboard thumbs */
+body{font-family:var(--font-body),system-ui,-apple-system,sans-serif;line-height:1.55}
+h1,h2,h3,.brand,.stats b{font-family:var(--font-display),var(--font-body),sans-serif;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+.crumbs a{color:var(--link)}
+.crumbs a:hover{text-decoration:underline}
+.catcard{display:block;color:var(--text);cursor:pointer}
+.catcard h3{color:var(--text);margin:0 0 6px;font-size:19px}
+.catcard p{color:var(--muted);margin:0 0 14px}
+.viewcat{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;
+ background:var(--surface);color:var(--link);font-weight:700;font-size:14px;transition:.3s var(--ease)}
+.catcard:hover .viewcat{background:var(--cta);color:#fff}
+.catcard:focus-visible,.btn:focus-visible,select:focus-visible,input:focus-visible{
+ outline:3px solid rgba(0,113,227,.45);outline-offset:2px}
+.card h3{overflow-wrap:anywhere;line-height:1.3}
+.thumb{background:repeating-conic-gradient(#e8e8ed 0 25%,#f5f5f7 0 50%) 0 0/22px 22px}
+.thumb img{object-fit:contain;padding:8px;box-sizing:border-box}
+.controls input,.controls select{min-height:44px;font-family:inherit;font-size:15px}
+.count{color:var(--muted);font-weight:600}
+@media(max-width:640px){.controls{flex-direction:column}.controls input,.controls select{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
