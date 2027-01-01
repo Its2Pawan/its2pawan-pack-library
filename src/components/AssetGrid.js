@@ -25,7 +25,7 @@ export function Card({item}){
 export default function AssetGrid({items}){
  const [q,setQ]=useState(''),[type,setType]=useState(''),[game,setGame]=useState(''),[cat,setCat]=useState(''),[shown,setShown]=useState(48);
  const games=[...new Set(items.map(i=>i.game))].sort(),cats=[...new Set(items.map(i=>i.category))].sort();
- const list=useMemo(()=>items.filter(i=>(!type||i.type===type)&&(!game||i.game===game)&&(!cat||i.category===cat)&&
+ const list=useMemo(()=>[...items].reverse().filter(i=>(!type||i.type===type)&&(!game||i.game===game)&&(!cat||i.category===cat)&&
   (!q||(i.name+' '+i.type+' '+i.game+' '+i.category).toLowerCase().includes(q.toLowerCase()))),[items,q,type,game,cat]);
  return <><div className="controls">
   <input type="search" placeholder="Search assets… e.g. minecraft background" aria-label="Search assets" value={q} onChange={e=>setQ(e.target.value)}/>

@@ -36,6 +36,20 @@ its2pawan-pack-library/
 └── .github/                 PR template, issue templates, validation + catalog workflows
 ```
 
+## About the assets
+
+Assets here are collected from public sources and community contributions to help creators.
+Our intention is only to help the creator community — not to harm anyone or take anyone's work.
+If you are a rights holder and want an asset removed, open an issue and it will be taken down.
+
+## Rules
+
+- Newest assets show first on the website.
+- Pull requests that only add assets under `library/` and pass validation are **auto-merged**.
+- Blocked extensions are never allowed (APK, EXE, DLL, BAT, PS1, ISO, key files and similar executables/installers) — the PR check rejects them automatically.
+- Allowed: image, GIF, video, audio, font, PSD, AI, zip — max 50 MB per file.
+- Only upload work you made or may share.
+
 ## Upload your pack (PR)
 
 1. Fork this repo (or use **Add file → Upload files** on GitHub — no git needed).

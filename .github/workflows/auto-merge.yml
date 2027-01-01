@@ -1,0 +1,34 @@
+name: Auto-merge library PRs
+on:
+  pull_request:
+    paths: ['library/**']
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  auto-merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate paths, types, blocked extensions
+        run: |
+          git fetch origin main
+          node scripts/validate-library.mjs
+      - name: Check file sizes (max 50 MB)
+        run: |
+          fail=0
+          for f in $(git diff --name-only origin/main...HEAD); do
+            if [ -f "$f" ] && [ "$(stat -c%s "$f")" -gt 52428800 ]; then
+              echo "Too big (>50MB): $f"; fail=1
+            fi
+          done
+          exit $fail
+      - name: Auto-merge after checks pass
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr merge ${{ github.event.pull_request.number }} --squash --auto --repo ${{ github.repository }}
