@@ -1,3 +1,43 @@
-{"games":["minecraft","free-fire","bgmi","gta","valorant","roblox","fortnite","cod-mobile","general"],
-"editing":["gfx","gif","overlays","transitions","effects","sound-effects","backgrounds","text-animations","lower-thirds","intro-outro","fonts","presets","references"],
-"thumbnail":["background","icon","ui","character-render","text-effect","logo","banner","poster","overlay","profile","template","references"]}
+{
+ "games": [
+  "minecraft",
+  "free-fire",
+  "bgmi",
+  "gta",
+  "valorant",
+  "roblox",
+  "fortnite",
+  "cod-mobile",
+  "general"
+ ],
+ "editing": [
+  "gfx",
+  "gif",
+  "overlays",
+  "transitions",
+  "effects",
+  "sound-effects",
+  "backgrounds",
+  "text-animations",
+  "lower-thirds",
+  "intro-outro",
+  "fonts",
+  "presets",
+  "references"
+ ],
+ "thumbnail": [
+  "background",
+  "icon",
+  "ui",
+  "character-render",
+  "text-effect",
+  "logo",
+  "banner",
+  "poster",
+  "overlay",
+  "profile",
+  "template",
+  "references",
+  "fonts"
+ ]
+}

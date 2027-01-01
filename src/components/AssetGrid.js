@@ -9,6 +9,9 @@ export function Preview({item}){
  if(['mp4','webm','mov'].includes(item.ext))return <video muted loop playsInline preload="metadata" src={url}
    onMouseOver={e=>e.currentTarget.play()} onMouseOut={e=>e.currentTarget.pause()}/>;
  if(['mp3','wav','ogg'].includes(item.ext))return <audio controls preload="none" src={url}/>;
+ if(['ttf','otf','woff2'].includes(item.ext)){const fam='f-'+item.path.replace(/[^a-z0-9]/gi,'-');
+  return <span className="fontprev"><style>{`@font-face{font-family:'${fam}';src:url('${url}');font-display:swap}`}</style>
+  <span style={{fontFamily:`'${fam}',sans-serif`}}>Assets Library</span><small>AaBbCc 123</small></span>;}
  return <span className="file">.{item.ext}</span>;
 }
 export function Card({item}){
