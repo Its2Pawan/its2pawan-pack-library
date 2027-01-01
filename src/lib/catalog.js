@@ -13,4 +13,4 @@ export function getCatalog(){
  if(existsSync(lib))walk(lib);
  return items.sort((a,b)=>a.path.localeCompare(b.path));
 }
-export const rawUrl=p=>`https://raw.githubusercontent.com/Its2Pawan/its2pawan-pack-library/main/${p.split('/').map(encodeURIComponent).join('/')}`;
+export const rawUrl=p=>`https://raw.githubusercontent.com/Its2Pawan/assets-library-packs/main/${p.split('/').map(encodeURIComponent).join('/')}`;

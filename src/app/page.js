@@ -15,7 +15,7 @@ export default function Home(){
    <div><b>9</b><small>games</small></div>
   </div>
   <div className="cta"><Link className="btn primary" href="#library">Visit Library</Link>
-  <a className="btn" href="https://github.com/Its2Pawan/its2pawan-pack-library/upload/main/library" target="_blank" rel="noopener">Upload your pack</a></div>
+  <a className="btn" href="https://github.com/Its2Pawan/assets-library-packs/upload/main/library" target="_blank" rel="noopener">Upload your pack</a></div>
  </section>
  <main id="library"><AssetGrid items={items}/>
   <section className="contribute" id="contribute"><h2>Contribute your pack</h2>
@@ -24,6 +24,6 @@ export default function Home(){
    <code>library/thumbnail/&lt;game&gt;/&lt;category&gt;/your-file</code>.</li>
    <li>Image, GIF, video, audio, font, PSD and zip packs allowed (max 50 MB per file).</li>
    <li>Open a pull request. After merge it appears here automatically.</li></ol>
-   <a className="btn primary" href="https://github.com/Its2Pawan/its2pawan-pack-library/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Full upload guide</a>
+   <a className="btn primary" href="https://github.com/Its2Pawan/assets-library-packs/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Full upload guide</a>
   </section><Contributors/></main></>;
 }

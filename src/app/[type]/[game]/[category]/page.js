@@ -15,7 +15,7 @@ export async function generateMetadata({params}){
  const title=`${pretty(game)} ${pretty(category)} — ${pretty(type)} Pack Free Download`;
  const description=`Download free ${pretty(game)} ${pretty(category)} ${type} assets (${n} in library). Image, GIF and video packs for ${pretty(game)} creators. Upload your own ${pretty(category)} pack with a GitHub pull request.`;
  const first=getCatalog().find(i=>i.type===type&&i.game===game&&i.category===category&&['png','jpg','jpeg','webp'].includes(i.ext));
- const og=first?`https://raw.githubusercontent.com/Its2Pawan/its2pawan-pack-library/main/${first.path}`:undefined;
+ const og=first?`https://raw.githubusercontent.com/Its2Pawan/assets-library-packs/main/${first.path}`:undefined;
  return {title,description,keywords:[`${game} ${category}`,`${game} ${type} pack`,`free ${category} download`,`${game} gfx`,`${category} png`],
   alternates:{canonical:`/${type}/${game}/${category}/`},robots:{index:true,follow:true},
   openGraph:{title,description,url:`${SITE}/${type}/${game}/${category}/`,type:'website',siteName:'Assets Library',images:og?[og]:[]},

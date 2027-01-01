@@ -1,7 +1,7 @@
 import tax from '../lib/taxonomy.json';
 import {SITE} from '../lib/site';
 import {getCatalog} from '../lib/catalog';
-const RAW='https://raw.githubusercontent.com/Its2Pawan/its2pawan-pack-library/main/';
+const RAW='https://raw.githubusercontent.com/Its2Pawan/assets-library-packs/main/';
 export default function sitemap(){
  const items=getCatalog();
  const entries=[{url:`${SITE}/`,changeFrequency:'daily'},

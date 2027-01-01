@@ -12,14 +12,14 @@ export async function generateMetadata({params}){
  const i=await find(params);if(!i)return {};
  const title=`${i.name} — ${pretty(i.game)} ${pretty(i.category)} Free Download`;
  const description=`Download ${i.name} free: ${pretty(i.game)} ${pretty(i.category)} ${i.type} asset from Assets Library. Direct download, no signup.`;
- const raw=`https://raw.githubusercontent.com/Its2Pawan/its2pawan-pack-library/main/${i.path}`;
+ const raw=`https://raw.githubusercontent.com/Its2Pawan/assets-library-packs/main/${i.path}`;
  return {title,description,keywords:[i.name,`${i.game} ${i.category}`,`free ${i.category} download`],
   alternates:{canonical:`/asset/${slugOf(i).join('/')}/`},robots:{index:true,follow:true},
   openGraph:{title,description,url:`${SITE}/asset/${slugOf(i).join('/')}/`,type:'website',siteName:'Assets Library',images:[raw]},
   twitter:{card:'summary_large_image',title,description,images:[raw]}};}
 export default async function AssetPage({params}){
  const i=await find(params);if(!i)notFound();
- const raw=`https://raw.githubusercontent.com/Its2Pawan/its2pawan-pack-library/main/${i.path}`;
+ const raw=`https://raw.githubusercontent.com/Its2Pawan/assets-library-packs/main/${i.path}`;
  const ld={"@context":"https://schema.org","@type":"ImageObject",name:i.name,contentUrl:raw,
   url:`${SITE}/asset/${slugOf(i).join('/')}/`,license:`${SITE}/about/`};
  return <main>

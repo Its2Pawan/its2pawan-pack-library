@@ -12,7 +12,7 @@ export default function Nav(){
    <Link href="/thumbnail/minecraft/fonts/" onClick={()=>setOpen(false)}>Fonts</Link>
    <Link href="/#library" onClick={()=>setOpen(false)}>Visit Library</Link>
    <a href="https://github.com/Its2Pawan/its2pawan-pack-library" target="_blank" rel="noopener">GitHub</a>
-   <a className="btn primary small" href="https://github.com/Its2Pawan/its2pawan-pack-library/upload/main/library" target="_blank" rel="noopener">Upload pack</a>
+   <a className="btn primary small" href="https://github.com/Its2Pawan/assets-library-packs/upload/main/library" target="_blank" rel="noopener">Upload pack</a>
   </div>
   <button className="burger" aria-label="Menu" aria-expanded={open} onClick={()=>setOpen(!open)}><span className={"burger-lines"+(open?" open":"")} aria-hidden="true"><i></i><i></i><i></i></span></button>
  </nav></header>;

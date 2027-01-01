@@ -2,7 +2,7 @@
 import {useEffect,useState} from 'react';
 export default function Contributors(){
  const [list,setList]=useState([]);
- useEffect(()=>{fetch('https://api.github.com/repos/Its2Pawan/its2pawan-pack-library/contributors?per_page=100')
+ useEffect(()=>{fetch('https://api.github.com/repos/Its2Pawan/assets-library-packs/contributors?per_page=100')
   .then(r=>r.ok?r.json():[]).then(d=>Array.isArray(d)&&setList(d)).catch(()=>{});},[]);
  const names=list.length?list:[{login:'Its2Pawan',html_url:'https://github.com/Its2Pawan',avatar_url:'https://github.com/Its2Pawan.png?size=80'},
   {login:'ALLAY-XD-20',html_url:'https://github.com/ALLAY-XD-20',avatar_url:'https://github.com/ALLAY-XD-20.png?size=80'}];

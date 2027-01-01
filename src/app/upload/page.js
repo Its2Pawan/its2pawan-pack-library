@@ -7,5 +7,5 @@ export default function Upload(){return <main><h1>Upload your pack</h1>
 <li>Put your file at <code>library/editing/&lt;game&gt;/&lt;category&gt;/your-file</code> or <code>library/thumbnail/&lt;game&gt;/&lt;category&gt;/your-file</code>.</li>
 <li>Image, GIF, video, audio, font, PSD and zip packs allowed (max 50 MB per file).</li>
 <li>Open a pull request. After merge it appears here automatically and your name joins Contributors.</li></ol>
-<a className="btn primary" href="https://github.com/Its2Pawan/its2pawan-pack-library/upload/main/library" target="_blank" rel="noopener">Upload on GitHub</a>
+<a className="btn primary" href="https://github.com/Its2Pawan/assets-library-packs/upload/main/library" target="_blank" rel="noopener">Upload on GitHub</a>
 </section></main>;}

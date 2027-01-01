@@ -11,7 +11,7 @@ export async function GET(req,{params}){
  const headers={'Content-Type':TYPES[ext]||'application/octet-stream',
   'Content-Disposition':`attachment; filename="${name}"`,'Cache-Control':'public, max-age=3600'};
  try{const data=await readFile(join(process.cwd(),rel));return new Response(data,{headers});}catch{}
- const url=`https://raw.githubusercontent.com/Its2Pawan/its2pawan-pack-library/main/${rel.split('/').map(encodeURIComponent).join('/')}`;
+ const url=`https://raw.githubusercontent.com/Its2Pawan/assets-library-packs/main/${rel.split('/').map(encodeURIComponent).join('/')}`;
  const upstream=await fetch(url);
  if(!upstream.ok)return new Response('Not found',{status:404});
  return new Response(upstream.body,{headers});
