@@ -98,3 +98,4 @@ footer{background:var(--surface);color:#6e6e73;font-size:13px;padding:28px clamp
 /* smooth visit-library scroll, navbar ke neeche section sahi rukta hai */
 #library{scroll-margin-top:96px}
 html{scroll-behavior:smooth}
+.more{text-align:center;margin:28px 0}

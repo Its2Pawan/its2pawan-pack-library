@@ -20,7 +20,7 @@ export function Card({item}){
  </div></article>;
 }
 export default function AssetGrid({items}){
- const [q,setQ]=useState(''),[type,setType]=useState(''),[game,setGame]=useState(''),[cat,setCat]=useState('');
+ const [q,setQ]=useState(''),[type,setType]=useState(''),[game,setGame]=useState(''),[cat,setCat]=useState(''),[shown,setShown]=useState(48);
  const games=[...new Set(items.map(i=>i.game))].sort(),cats=[...new Set(items.map(i=>i.category))].sort();
  const list=useMemo(()=>items.filter(i=>(!type||i.type===type)&&(!game||i.game===game)&&(!cat||i.category===cat)&&
   (!q||(i.name+' '+i.type+' '+i.game+' '+i.category).toLowerCase().includes(q.toLowerCase()))),[items,q,type,game,cat]);
@@ -31,6 +31,6 @@ export default function AssetGrid({items}){
   <select aria-label="Category" value={cat} onChange={e=>setCat(e.target.value)}><option value="">All categories</option>{cats.map(c=><option key={c} value={c}>{pretty(c)}</option>)}</select>
  </div>
  <p className="count">{list.length} asset(s)</p>
- {list.length?<section className="grid">{list.map(i=><Card key={i.path} item={i}/>)}</section>
+ {list.length?<><section className="grid">{list.slice(0,shown).map(i=><Card key={i.path} item={i}/>)}</section>{shown<list.length&&<p className="more"><button className="btn" onClick={()=>setShown(shown+48)}>Show more assets ({list.length-shown} left)</button></p>}</>
  :<p className="empty">No assets here yet. Be the first — upload this pack with a PR.</p>}</>;
 }
