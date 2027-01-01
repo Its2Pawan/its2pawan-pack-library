@@ -24,6 +24,6 @@ export default function RootLayout({children}){
  return <html lang="en" className={`${display.variable} ${body.variable}`}><body>
   <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(ld)}}/>
   <Nav/>{children}
-  <footer>Assets Library — free for all creators · Only upload work you made or may share.</footer>
+  <footer>Assets Library — free for all creators · <a href="/about/">About</a> · <a href="/contributors/">Contributors</a> · <a href="/upload/">Upload</a> · Only upload work you made or may share.</footer>
  </body></html>;
 }

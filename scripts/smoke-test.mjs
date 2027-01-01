@@ -17,7 +17,7 @@ try{
  const ed=await (await fetch(BASE+'/editing/free-fire/gif/')).text();
  check('editing gif page',ed.includes('Free Fire Gif'));
  const sm=await (await fetch(BASE+'/sitemap.xml')).text();
- check('sitemap 246 urls',(sm.match(/<url>/g)||[]).length===246);
+ check('sitemap urls+images',(sm.match(/<loc>/g)||[]).length>=1750&&sm.includes('<image:image>'));
  const rb=await (await fetch(BASE+'/robots.txt')).text();
  check('robots sitemap line',rb.includes('sitemap.xml'));
  const cj=await (await fetch(BASE+'/catalog.json')).json();
