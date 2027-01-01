@@ -9,6 +9,7 @@ export default function Nav(){
   <div className={"links"+(open?" open":"")}>
    <Link href="/editing/" onClick={()=>setOpen(false)}>Editing</Link>
    <Link href="/thumbnail/" onClick={()=>setOpen(false)}>Thumbnail</Link>
+   <Link href="/thumbnail/minecraft/fonts/" onClick={()=>setOpen(false)}>Fonts</Link>
    <Link href="/#library" onClick={()=>setOpen(false)}>Visit Library</Link>
    <a href="https://github.com/Its2Pawan/its2pawan-pack-library" target="_blank" rel="noopener">GitHub</a>
    <a className="btn primary small" href="https://github.com/Its2Pawan/its2pawan-pack-library/upload/main/library" target="_blank" rel="noopener">Upload pack</a>
