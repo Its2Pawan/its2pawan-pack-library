@@ -17,7 +17,7 @@ export default function Home(){
    <div><b>{items.filter(i=>i.type==='thumbnail').length}</b><small>thumbnail</small></div>
    <div><b>9</b><small>games</small></div>
   </div>
-  <div className="cta"><Link className="btn primary" href="#library">Visit Library</Link>
+  <div className="cta"><Link className="btn primary" href="/library/">Visit Library</Link>
   <a className="btn" href="https://github.com/Its2Pawan/assets-library-packs/upload/main/library" target="_blank" rel="noopener">Upload your pack</a></div>
  </section>
  <main id="library">
