@@ -4,7 +4,7 @@ import Link from 'next/link';
 export default function Nav(){
  const [open,setOpen]=useState(false);
  return <header className="navwrap"><nav className="notchnav" aria-label="Main">
-  <Link className="brand" href="/"><span className="logo" aria-hidden="true"><i></i></span><b>Assets</b> Library</Link>
+  <Link className="brand" href="/"><span className="logo" aria-hidden="true"><i className="l1"></i><i className="l2"></i><i className="l3"></i></span><b>Assets</b> Library</Link>
   <span className="notch" aria-hidden="true"></span>
   <div className={"links"+(open?" open":"")}>
    <Link href="/editing/" onClick={()=>setOpen(false)}>Editing</Link>

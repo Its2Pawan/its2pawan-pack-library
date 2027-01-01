@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import AssetGrid from '../components/AssetGrid';
+import Contributors from '../components/Contributors';
 import {getCatalog} from '../lib/catalog';
 export default function Home(){
  const items=getCatalog();
@@ -24,5 +25,5 @@ export default function Home(){
    <li>Image, GIF, video, audio, font, PSD and zip packs allowed (max 50 MB per file).</li>
    <li>Open a pull request. After merge it appears here automatically.</li></ol>
    <a className="btn primary" href="https://github.com/Its2Pawan/its2pawan-pack-library/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Full upload guide</a>
-  </section></main></>;
+  </section><Contributors/></main></>;
 }

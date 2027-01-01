@@ -11,8 +11,8 @@ export async function generateMetadata({params}){
  const {type,game}=await params;
  const title=`${pretty(game)} ${pretty(type)} Pack — Free Download`;
  const description=`Free ${pretty(game)} ${type} pack: ${tax[type].map(pretty).join(', ')}. Browse and download ${pretty(game)} ${type} assets, or contribute your own pack via GitHub PR.`;
- return {title,description,alternates:{canonical:`/${type}/${game}/`},
-  openGraph:{title,description,url:`${SITE}/${type}/${game}/`},twitter:{card:'summary',title,description}};
+ return {title,description,keywords:[`${game} ${type} pack`,`free ${game} ${type} download`,`${game} gfx pack`],robots:{index:true,follow:true},alternates:{canonical:`/${type}/${game}/`},
+  openGraph:{title,description,url:`${SITE}/${type}/${game}/`},twitter:{card:'summary_large_image',title,description}};
 }
 export default async function GamePage({params}){
  const {type,game}=await params;if(!tax[type]||!tax.games.includes(game))notFound();

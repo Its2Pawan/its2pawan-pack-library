@@ -5,7 +5,7 @@ const size=n=>n>1048576?(n/1048576).toFixed(1)+' MB':Math.max(1,Math.round(n/102
 const raw=p=>`https://raw.githubusercontent.com/Its2Pawan/its2pawan-pack-library/main/${p.split('/').map(encodeURIComponent).join('/')}`;
 export function Preview({item}){
  const url=raw(item.path);
- if(['png','jpg','jpeg','webp','gif','svg'].includes(item.ext))return <img loading="lazy" src={url} alt={item.name}/>;
+ if(['png','jpg','jpeg','webp','gif','svg'].includes(item.ext))return <img loading="lazy" decoding="async" src={`/_next/image?url=${encodeURIComponent(url)}&w=640&q=75`} onError={e=>{if(e.currentTarget.src!==url)e.currentTarget.src=url;}} alt={item.name}/>;
  if(['mp4','webm','mov'].includes(item.ext))return <video muted loop playsInline preload="metadata" src={url}
    onMouseOver={e=>e.currentTarget.play()} onMouseOut={e=>e.currentTarget.pause()}/>;
  if(['mp3','wav','ogg'].includes(item.ext))return <audio controls preload="none" src={url}/>;
